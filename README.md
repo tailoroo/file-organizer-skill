@@ -4,8 +4,16 @@
 
 ## 安装
 
+Linux / Mac：
+
 ```bash
 git clone https://github.com/tailoroo/file-organizer-skill.git ~/.claude/skills/file-organizer
+```
+
+Windows（PowerShell）：
+
+```powershell
+git clone https://github.com/tailoroo/file-organizer-skill.git $HOME/.claude/skills/file-organizer
 ```
 
 ## 使用
